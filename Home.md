@@ -30,7 +30,7 @@ CubeEvil4 contains **no game data**. You need your own images of both debug disc
 
 | | Minimum | Recommended |
 |---|---|---|
-| **Android** | 6.0 | – |
+| **Android** | 7.0 | 10.0 (Vulkan) |
 | **Processor** | ARM, 32- or 64-bit | 64-bit |
 | **Graphics** | OpenGL ES 3.0 | – |
 | **RAM** | – | 4 GB or more |
