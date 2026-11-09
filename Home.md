@@ -32,8 +32,8 @@ CubeEvil4 contains **no game data**. You need your own images of both debug disc
 |---|---|---|
 | **Android** | 7.0 | 10.0 (Vulkan) |
 | **Processor** | ARM, 32- or 64-bit | 64-bit |
-| **Graphics** | OpenGL ES 3.0 | – |
-| **RAM** | – | 4 GB or more |
+| **Graphics** | OpenGL ES 3.0 | - |
+| **RAM** | 2 GB | 4 GB or more |
 | **Free storage** | about 3 GB (to import both discs) | – |
 | **Input** | Game controller (built in, USB or Bluetooth) **or** touch screen | Game controller |
 | **Gyroscope** | – | Optional, for gyro aiming |
