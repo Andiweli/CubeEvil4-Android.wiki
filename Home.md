@@ -1,14 +1,14 @@
 # About CubeEvil4
 
-**CubeEvil4** is an unofficial, native Android port of the GameCube debug build of *Resident Evil 4* (`G4BE08`, the "Nov 25 2004" prototype on two discs).
+**CubeEvil4** is an unofficial, native Android port of *Resident Evil 4* for the Nintendo GameCube.
 
 It is **not** a remake and **not** an emulator. The app runs the original game code, compiled for ARM from the complete decompilation in this repository. Only the GameCube platform layer (graphics, video timing, OS, disc, controller, sound, memory card, ARAM, movies) is replaced by Android code.
 
-CubeEvil4 contains **no game data**. You need your own images of both debug discs.
+CubeEvil4 contains **no game data**. You need your own images of your game discs.
 
-> **Status: Beta.** The whole game can be played from start to finish.
+> **Status: Release Candidate.** The whole game can be played from start to finish. Bugs can still occur, because the game is based on a debug source code that dates several months before the release version.
 
-**Quick links:** [Install](#what-do-i-need-to-install-the-game) · [Supported discs](#which-discs-are-supported) · [Basic features](#what-are-the-basic-features) · [Extra features](#what-are-the-additional-features) · [Performance](#which-features-need-more-performance) · [Known issues](#known-issues-and-notes) · [Discord](https://discord.gg/AB3WVBqD5G) · [Beta releases](https://github.com/Andiweli/CubeEvil4-Android/releases)
+**Quick links:** [Install](#what-do-i-need-to-install-the-game) · [Supported discs](#which-discs-are-supported) · [Basic features](#what-are-the-basic-features) · [Extra features](#what-are-the-additional-features) · [Performance](#which-features-need-more-performance) · [Known issues](#known-issues-and-notes) · [Discord](https://discord.gg/AB3WVBqD5G) · [Releases](https://github.com/Andiweli/CubeEvil4-Android/releases)
 
 ---
 
@@ -31,40 +31,37 @@ CubeEvil4 contains **no game data**. You need your own images of both debug disc
 | | Minimum | Recommended |
 |---|---|---|
 | **Android** | 7.0 | 10.0 (Vulkan) |
-| **Processor** | ARM, 32- or 64-bit | 64-bit |
-| **Graphics** | OpenGL ES 3.0 | - |
+| **Processor** | ARM, 32- or 64-bit | – |
+| **Graphics** | OpenGL ES 3.0 | – |
 | **RAM** | 2 GB | 4 GB or more |
 | **Free storage** | about 3 GB (to import both discs) | – |
 | **Input** | Game controller (built in, USB or Bluetooth) **or** touch screen | Game controller |
 | **Gyroscope** | – | Optional, for gyro aiming |
-| **Game data** | Your own disc images (ISO or GCM) of **both** discs of the `G4BE08` debug build | – |
+| **Game data** | Your own disc images (ISO or GCM) of **both** discs of a [supported version](#which-discs-are-supported) | – |
 
 **Also needed:**
 
 - The APK from the [Releases page](https://github.com/Andiweli/CubeEvil4-Android/releases).
 - Your own disc images. They are **not** included and will never be distributed with the app.
 
-> **32-bit-only devices:** some of them cannot start the game. One device with Android 14 showed the error *"core not started: MEM1 … is taken in this process"*: Android keeps its own memory at the address the game needs. This does not depend on the amount of RAM. A device that runs 64-bit apps is recommended.
-
 ---
 
 ## Which discs are supported?
 
-CubeEvil4 supports **one specific version only**:
+CubeEvil4 supports the following versions of *Resident Evil 4* for the GameCube:
 
-| | |
-|---|---|
-| **Game** | Resident Evil 4, GameCube **debug build** (prototype) |
-| **Build ID** | `G4BE08` |
-| **Build date** | November 25, 2004 |
-| **Discs** | **Two discs, both required** |
-| **Image formats** | ISO or GCM |
+| Version | Region | Discs | Image formats |
+|---|---|---|---|
+| **Retail release** | **US** (NTSC-U) | 2 | ISO or GCM |
+| **Retail release** | **EU** (PAL) | 2 | ISO or GCM |
+| **Retail release** | **JP** (NTSC-J) | 2 | ISO or GCM |
+| **Debug build** `G4BE08` (prototype, Nov 25, 2004) | – | 2 | ISO or GCM |
 
-- **Disc 1** contains `main.dol` and most of the game modules (RELs).
-- **Disc 2** contains the four modules for the island stages.
-- The game starts only once **both** discs are imported.
+- **Both discs** of your version are required. The game starts only once both discs are imported.
+- Use images of **one** version for both discs. Do not mix discs of different versions.
+- Images are imported into the app, so you need enough free storage (about 3 GB).
 
-The port is built from the decompilation of exactly this build. Other versions of the game (for example retail releases) are therefore not supported.
+The code of the port is based on the decompilation of the debug build `G4BE08`. With the debug build, the game code is the same as in the repository; see [Known issues and notes](#known-issues-and-notes).
 
 ---
 
@@ -97,6 +94,7 @@ If your controller's face buttons are labelled the other way round, tick **"Swap
 **Saving**
 
 - The memory card is a file inside the app. Save at the typewriter as in the original.
+- You can also use [Instant Save](#instant-save).
 
 **Controls**
 
@@ -118,11 +116,29 @@ If your controller's face buttons are labelled the other way round, tick **"Swap
 | R2 | R | ready weapon |
 | L2 | L | knife |
 | R1 | Z | map |
-| SELECT | – | app menu (hold: debug menu) |
+| SELECT | – | app menu |
 
 ---
 
 ## What are the additional features?
+
+### Instant Save
+
+Instant Save lets you save and resume your progress at any time, so you do not have to reach a typewriter first. It works next to the normal memory card saves.
+
+<!-- TODO Andreas: menu location, number of slots, limits (e.g. cutscenes/movies), relation to .gci export -->
+
+### Filters
+
+Filters change the look of the picture. You can switch them on and off in the app menu. They are optional and do not change the game itself.
+
+<!-- TODO Andreas: list of filters and short description of each -->
+
+### Cheats
+
+Cheats are optional and can be switched on in the app menu.
+
+<!-- TODO Andreas: list of cheats, effect on saves/achievements, how to switch them off -->
 
 ### Graphics options (app menu → Graphics)
 
@@ -164,10 +180,6 @@ Latching works on touch controls and on a controller.
 - Send or save a report for bug reports.
 - **R3 = graphics capture** (only when this option is switched on).
 
-### Debug menu
-
-- **Hold SELECT for about a second** to open the game's own debug menu (for example to choose rooms). See [Known issues and notes](#known-issues-and-notes) before using it.
-
 ---
 
 ## Which features need more performance?
@@ -181,39 +193,29 @@ The base game runs natively and is the same on every device. How demanding it is
 | **Anti-aliasing** | 🟠 Medium to high | |
 | **Depth of field** | 🟠 Medium to high | |
 | **Anisotropic texture filter** | 🟡 Low to medium | |
+| **Filters** | 🟡 Depends on the filter | |
 | **Dynamic resolution** | 🟡 Varies | Meant to adapt the picture to the device. |
 | FPS display | 🟢 Very low | |
 | Picture format (4:3, 16:9, Stretched) | 🟢 Very low | |
 | Gyro aiming, knife by swipe, latching, Alternate Controls, touch controls | 🟢 Very low | Input only. |
-| Memory card import / export, error report | 🟢 None while playing | |
+| Cheats, memory card import / export, error report | 🟢 None while playing | |
 
 **Tips for weaker devices**
 
 - Start with the default settings and raise one option at a time.
 - Resolution and 60 FPS have the biggest effect on speed; try these first if the game stutters.
-- A **64-bit device with 4 GB RAM or more** is recommended.
+- A device with **4 GB RAM or more** is recommended.
 - An effect can stutter briefly **the first time it appears** while its shader is built. The app prepares the 4266 shaders it already knows (village, lake, much of the castle, the island finale) ahead of time; the rest follows from testers' reports.
 
----
-
-## Tested devices
-
-- Retroid Pocket Flip 2 (Android 13)
-- POCO X7 Pro (Android 16)
-- Samsung Galaxy S10 (SCV40, Android 10): played from the village to the end credits
-
-Played through on a 64-bit phone: title, movies, every chapter up to the jet ski ride and the end credits. Saving at the typewriter and loading was tested on 32- and 64-bit devices.
-
-Have you tested another device? Report it on [Discord (The Lair)](https://discord.gg/AB3WVBqD5G) or open an [issue](https://github.com/Andiweli/CubeEvil4-Android/issues).
 
 ---
 
 ## Known issues and notes
 
-- **Beta status:** the whole game is playable, but bugs can remain.
-- **The game is a debug build.** Its internal debug menu is still switched on (hold SELECT). It is the developers' internal tool from 2004. Some of its options can hang or crash the game or leave the game, and a save made afterwards, in an odd state. Such problems come from the debug build itself, not from the port.
-- **32-bit-only devices** may not start the game (see [requirements](#what-do-i-need-to-install-the-game)).
+- **Release Candidate:** the whole game is playable, but bugs can still occur. The game is based on a debug source code that dates several months before the release version.
 - **First-time stutter** of effects while shaders are built (see [performance](#which-features-need-more-performance)).
+
+Found a bug? Use the error report in the app menu and tell us on [Discord](https://discord.gg/AB3WVBqD5G) or in the [issues](https://github.com/Andiweli/CubeEvil4-Android/issues).
 
 ---
 
