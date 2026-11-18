@@ -6,7 +6,7 @@ It is **not** a remake and **not** an emulator. The app runs the original game c
 
 CubeEvil4 contains **no game data**. You need your own images of your game discs.
 
-> **Status: Release Candidate.** The whole game can be played from start to finish. Bugs can still occur, because the game is based on a debug source code that dates several months before the release version.
+> **Status:** The whole game can be played from start to finish. Bugs can still occur, because the game is based on a debug source code that dates several months before the release version.
 
 **Quick links:** [Install](#what-do-i-need-to-install-the-game) · [Supported discs](#which-discs-are-supported) · [Basic features](#what-are-the-basic-features) · [Extra features](#what-are-the-additional-features) · [Performance](#which-features-need-more-performance) · [Known issues](#known-issues-and-notes) · [Discord](https://discord.gg/AB3WVBqD5G) · [Releases](https://github.com/Andiweli/CubeEvil4-Android/releases)
 
