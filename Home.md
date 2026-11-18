@@ -54,7 +54,7 @@ CubeEvil4 supports the following retail versions of *Resident Evil 4* for the Ga
 |---|---|---|---|---|
 | **Retail release** `G4BP08` | **EU** (PAL) | English, German, French, Spanish, Italian (chosen in the app menu) | 2 | ISO, GCM or RVZ |
 | **Retail release** `G4BE08` | **US** (NTSC-U) | English | 2 | ISO, GCM or RVZ |
-| **Retail release** `G4BJ08` | **JP** (NTSC-J) | Japanese (also the Korean fan translation) | 2 | ISO, GCM or RVZ |
+| **Retail release** `G4BJ08` | **JP** (NTSC-J) | Japanese | 2 | ISO, GCM or RVZ |
 
 - **Both discs** of your version are required. The game starts only once both discs are imported.
 - Use images of **one** version for both discs. Do not mix discs of different versions.
