@@ -8,7 +8,7 @@ CubeEvil4 contains **no game data**. You need your own images of your game discs
 
 > **Status: Release 1.1.0.** The whole game can be played from start to finish. Bugs can still occur, because the port is based on the source code of a debug build that dates several months before the release version.
 
-**Quick links:** [Install](#what-do-i-need-to-install-the-game) · [Supported discs](#which-discs-are-supported) · [Basic features](#what-are-the-basic-features) · [Extra features](#what-are-the-additional-features) · [Performance](#which-features-need-more-performance) · [Known issues](#known-issues-and-notes) · [Discord](https://discord.gg/AB3WVBqD5G) · [Releases](https://github.com/Andiweli/CubeEvil4-Android/releases)
+**Quick links:** [Install](#what-do-i-need-to-install-the-game) · [Supported discs](#which-discs-are-supported) · [Basic features](#what-are-the-basic-features) · [Extra features](#what-are-the-additional-features) · [Performance](#which-features-need-more-performance) · [Known issues](#known-issues-and-notes) · [Prototype vs. final game](Debug-Prototype-vs-Final-Game) · [Discord](https://discord.gg/AB3WVBqD5G) · [Releases](https://github.com/Andiweli/CubeEvil4-Android/releases)
 
 ---
 
@@ -32,6 +32,8 @@ CubeEvil4 contains **no game data**. You need your own images of your game discs
 7. [Known issues and notes](#known-issues-and-notes)
 8. [License](#license)
 9. [Legal](#legal)
+
+Separate page: [Debug prototype vs. final game](Debug-Prototype-vs-Final-Game): what the 2004 debug build does differently, which of its bugs CubeEvil4 fixes, and what stays as it is.
 
 ---
 
@@ -568,7 +570,7 @@ An effect can stutter briefly **the first time it appears** while its shader is 
 
 ## Known issues and notes
 
-- **Debug source:** the whole game is playable, but bugs can still occur. The game is based on the source code of a debug build that dates several months before the release version.
+- **Debug source:** the whole game is playable, but bugs can still occur. The game is based on the source code of a debug build that dates several months before the release version. What differs from the final game, and which of the prototype's bugs CubeEvil4 fixes: [Debug prototype vs. final game](Debug-Prototype-vs-Final-Game).
 - **First-time stutter** of effects while shaders are built (see [performance](#which-features-need-more-performance)). With 4 GB RAM or more, **Load shaders at start** (Management) avoids it.
 - **60 FPS** (experimental): big torch flames can still flicker now and then.
 - **Player characters** other than Leon (Ada, HUNK, Krauser, Wesker) are not made for the main game: bugs will occur with them.
